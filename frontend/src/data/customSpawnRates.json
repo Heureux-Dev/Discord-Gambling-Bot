@@ -1,0 +1,2512 @@
+{
+  "pidgey": {
+    "spawn": 28,
+    "catchRate": 0.39,
+    "rarity": "common",
+    "xpYield": 20,
+    "dustYield": 15,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "rattata": {
+    "spawn": 28,
+    "catchRate": 0.39,
+    "rarity": "common",
+    "xpYield": 20,
+    "dustYield": 15,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "zubat": {
+    "spawn": 28,
+    "catchRate": 0.39,
+    "rarity": "common",
+    "xpYield": 20,
+    "dustYield": 15,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "magikarp": {
+    "spawn": 28,
+    "catchRate": 0.39,
+    "rarity": "common",
+    "xpYield": 20,
+    "dustYield": 15,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "caterpie": {
+    "spawn": 28,
+    "catchRate": 0.39,
+    "rarity": "common",
+    "xpYield": 20,
+    "dustYield": 15,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "weedle": {
+    "spawn": 28,
+    "catchRate": 0.39,
+    "rarity": "common",
+    "xpYield": 20,
+    "dustYield": 15,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "bellsprout": {
+    "spawn": 28,
+    "catchRate": 0.39,
+    "rarity": "common",
+    "xpYield": 20,
+    "dustYield": 15,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "oddish": {
+    "spawn": 28,
+    "catchRate": 0.39,
+    "rarity": "common",
+    "xpYield": 20,
+    "dustYield": 15,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "geodude": {
+    "spawn": 28,
+    "catchRate": 0.39,
+    "rarity": "common",
+    "xpYield": 20,
+    "dustYield": 15,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "spearow": {
+    "spawn": 28,
+    "catchRate": 0.39,
+    "rarity": "common",
+    "xpYield": 20,
+    "dustYield": 15,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "paras": {
+    "spawn": 28,
+    "catchRate": 0.29,
+    "rarity": "common",
+    "xpYield": 20,
+    "dustYield": 15,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "krabby": {
+    "spawn": 28,
+    "catchRate": 0.35,
+    "rarity": "common",
+    "xpYield": 20,
+    "dustYield": 15,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "pikachu": {
+    "spawn": 7,
+    "catchRate": 0.29,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "vulpix": {
+    "spawn": 7,
+    "catchRate": 0.29,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "meowth": {
+    "spawn": 7,
+    "catchRate": 0.39,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "machop": {
+    "spawn": 7,
+    "catchRate": 0.28,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "psyduck": {
+    "spawn": 7,
+    "catchRate": 0.29,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "growlithe": {
+    "spawn": 7,
+    "catchRate": 0.29,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "tentacool": {
+    "spawn": 7,
+    "catchRate": 0.29,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "horsea": {
+    "spawn": 7,
+    "catchRate": 0.35,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "goldeen": {
+    "spawn": 7,
+    "catchRate": 0.35,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "sandshrew": {
+    "spawn": 7,
+    "catchRate": 0.39,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "slowpoke": {
+    "spawn": 7,
+    "catchRate": 0.29,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "gastly": {
+    "spawn": 7,
+    "catchRate": 0.29,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "bulbasaur": {
+    "spawn": 2,
+    "catchRate": 0.07,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "charmander": {
+    "spawn": 2,
+    "catchRate": 0.07,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "squirtle": {
+    "spawn": 2,
+    "catchRate": 0.07,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "ivysaur": {
+    "spawn": 2,
+    "catchRate": 0.07,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "charmeleon": {
+    "spawn": 2,
+    "catchRate": 0.07,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "wartortle": {
+    "spawn": 2,
+    "catchRate": 0.07,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "pidgeotto": {
+    "spawn": 2,
+    "catchRate": 0.18,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "pidgeot": {
+    "spawn": 2,
+    "catchRate": 0.07,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 3,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "butterfree": {
+    "spawn": 2,
+    "catchRate": 0.07,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 3,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "beedrill": {
+    "spawn": 2,
+    "catchRate": 0.07,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 3,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "gloom": {
+    "spawn": 2,
+    "catchRate": 0.18,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "nidorina": {
+    "spawn": 2,
+    "catchRate": 0.18,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "nidorino": {
+    "spawn": 2,
+    "catchRate": 0.18,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "kadabra": {
+    "spawn": 2,
+    "catchRate": 0.15,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "machoke": {
+    "spawn": 2,
+    "catchRate": 0.14,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "haunter": {
+    "spawn": 2,
+    "catchRate": 0.14,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "scyther": {
+    "spawn": 2,
+    "catchRate": 0.07,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "jynx": {
+    "spawn": 2,
+    "catchRate": 0.07,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 1,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "electabuzz": {
+    "spawn": 2,
+    "catchRate": 0.07,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "magmar": {
+    "spawn": 2,
+    "catchRate": 0.07,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "lickitung": {
+    "spawn": 2,
+    "catchRate": 0.07,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "porygon": {
+    "spawn": 2,
+    "catchRate": 0.07,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "omanyte": {
+    "spawn": 2,
+    "catchRate": 0.07,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "kabuto": {
+    "spawn": 2,
+    "catchRate": 0.07,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "eevee": {
+    "spawn": 2,
+    "catchRate": 0.07,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "dratini": {
+    "spawn": 2,
+    "catchRate": 0.07,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "dragonair": {
+    "spawn": 2,
+    "catchRate": 0.07,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "onix": {
+    "spawn": 2,
+    "catchRate": 0.07,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "mewtwo": {
+    "spawn": 1,
+    "catchRate": 0.01,
+    "rarity": "legendary",
+    "xpYield": 150,
+    "dustYield": 150,
+    "evolutionStage": 1,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "mew": {
+    "spawn": 1,
+    "catchRate": 0.03,
+    "rarity": "legendary",
+    "xpYield": 150,
+    "dustYield": 150,
+    "evolutionStage": 1,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "articuno": {
+    "spawn": 1,
+    "catchRate": 0.01,
+    "rarity": "legendary",
+    "xpYield": 150,
+    "dustYield": 150,
+    "evolutionStage": 1,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "zapdos": {
+    "spawn": 1,
+    "catchRate": 0.01,
+    "rarity": "legendary",
+    "xpYield": 150,
+    "dustYield": 150,
+    "evolutionStage": 1,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "moltres": {
+    "spawn": 1,
+    "catchRate": 0.01,
+    "rarity": "legendary",
+    "xpYield": 150,
+    "dustYield": 150,
+    "evolutionStage": 1,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "aerodactyl": {
+    "spawn": 2,
+    "catchRate": 0.07,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 1,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "kabutops": {
+    "spawn": 2,
+    "catchRate": 0.07,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "omastar": {
+    "spawn": 2,
+    "catchRate": 0.07,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "dragonite": {
+    "spawn": 2,
+    "catchRate": 0.07,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 3,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "venusaur": {
+    "spawn": 2,
+    "catchRate": 0.07,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 3,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "charizard": {
+    "spawn": 2,
+    "catchRate": 0.07,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 3,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "blastoise": {
+    "spawn": 2,
+    "catchRate": 0.07,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 3,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "metapod": {
+    "spawn": 6,
+    "catchRate": 0.18,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 2,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "kakuna": {
+    "spawn": 6,
+    "catchRate": 0.18,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 2,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "raticate": {
+    "spawn": 6,
+    "catchRate": 0.2,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "fearow": {
+    "spawn": 2,
+    "catchRate": 0.14,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "ekans": {
+    "spawn": 6,
+    "catchRate": 0.39,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "arbok": {
+    "spawn": 2,
+    "catchRate": 0.14,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "raichu": {
+    "spawn": 2,
+    "catchRate": 0.12,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "sandslash": {
+    "spawn": 2,
+    "catchRate": 0.14,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "nidoran-f": {
+    "spawn": 6,
+    "catchRate": 0.36,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "nidoqueen": {
+    "spawn": 2,
+    "catchRate": 0.07,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 3,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "nidoran-m": {
+    "spawn": 6,
+    "catchRate": 0.36,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "nidoking": {
+    "spawn": 2,
+    "catchRate": 0.07,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 3,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "clefairy": {
+    "spawn": 6,
+    "catchRate": 0.23,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "clefable": {
+    "spawn": 2,
+    "catchRate": 0.04,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "ninetales": {
+    "spawn": 2,
+    "catchRate": 0.12,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "jigglypuff": {
+    "spawn": 6,
+    "catchRate": 0.26,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "wigglytuff": {
+    "spawn": 2,
+    "catchRate": 0.08,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "golbat": {
+    "spawn": 2,
+    "catchRate": 0.14,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "vileplume": {
+    "spawn": 2,
+    "catchRate": 0.07,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 3,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "parasect": {
+    "spawn": 2,
+    "catchRate": 0.12,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "venonat": {
+    "spawn": 6,
+    "catchRate": 0.29,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "venomoth": {
+    "spawn": 2,
+    "catchRate": 0.12,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "diglett": {
+    "spawn": 6,
+    "catchRate": 0.39,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "dugtrio": {
+    "spawn": 2,
+    "catchRate": 0.08,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "persian": {
+    "spawn": 2,
+    "catchRate": 0.14,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "golduck": {
+    "spawn": 2,
+    "catchRate": 0.12,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "mankey": {
+    "spawn": 6,
+    "catchRate": 0.29,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "primeape": {
+    "spawn": 2,
+    "catchRate": 0.12,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "arcanine": {
+    "spawn": 2,
+    "catchRate": 0.12,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "poliwag": {
+    "spawn": 6,
+    "catchRate": 0.39,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "poliwhirl": {
+    "spawn": 6,
+    "catchRate": 0.18,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 2,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "poliwrath": {
+    "spawn": 2,
+    "catchRate": 0.07,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 3,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "abra": {
+    "spawn": 6,
+    "catchRate": 0.31,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "alakazam": {
+    "spawn": 2,
+    "catchRate": 0.08,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 3,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "machamp": {
+    "spawn": 2,
+    "catchRate": 0.07,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 3,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "weepinbell": {
+    "spawn": 6,
+    "catchRate": 0.18,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 2,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "victreebel": {
+    "spawn": 2,
+    "catchRate": 0.07,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 3,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "tentacruel": {
+    "spawn": 2,
+    "catchRate": 0.09,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "graveler": {
+    "spawn": 6,
+    "catchRate": 0.18,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 2,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "golem": {
+    "spawn": 2,
+    "catchRate": 0.07,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 3,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "ponyta": {
+    "spawn": 6,
+    "catchRate": 0.29,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "rapidash": {
+    "spawn": 2,
+    "catchRate": 0.09,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "slowbro": {
+    "spawn": 2,
+    "catchRate": 0.12,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "magnemite": {
+    "spawn": 6,
+    "catchRate": 0.29,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "magneton": {
+    "spawn": 2,
+    "catchRate": 0.09,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "farfetchd": {
+    "spawn": 2,
+    "catchRate": 0.07,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "doduo": {
+    "spawn": 6,
+    "catchRate": 0.29,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "dodrio": {
+    "spawn": 2,
+    "catchRate": 0.07,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "seel": {
+    "spawn": 6,
+    "catchRate": 0.29,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "dewgong": {
+    "spawn": 2,
+    "catchRate": 0.12,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "grimer": {
+    "spawn": 6,
+    "catchRate": 0.29,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "muk": {
+    "spawn": 2,
+    "catchRate": 0.12,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "shellder": {
+    "spawn": 6,
+    "catchRate": 0.29,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "cloyster": {
+    "spawn": 2,
+    "catchRate": 0.09,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "gengar": {
+    "spawn": 2,
+    "catchRate": 0.07,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 3,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "drowzee": {
+    "spawn": 6,
+    "catchRate": 0.29,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "hypno": {
+    "spawn": 2,
+    "catchRate": 0.12,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "kingler": {
+    "spawn": 2,
+    "catchRate": 0.09,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "voltorb": {
+    "spawn": 6,
+    "catchRate": 0.29,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "electrode": {
+    "spawn": 2,
+    "catchRate": 0.09,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "exeggcute": {
+    "spawn": 6,
+    "catchRate": 0.14,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "exeggutor": {
+    "spawn": 2,
+    "catchRate": 0.07,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "cubone": {
+    "spawn": 6,
+    "catchRate": 0.29,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "marowak": {
+    "spawn": 2,
+    "catchRate": 0.12,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "hitmonlee": {
+    "spawn": 2,
+    "catchRate": 0.07,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 1,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "hitmonchan": {
+    "spawn": 2,
+    "catchRate": 0.07,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 1,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "koffing": {
+    "spawn": 6,
+    "catchRate": 0.29,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "weezing": {
+    "spawn": 2,
+    "catchRate": 0.09,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "rhyhorn": {
+    "spawn": 6,
+    "catchRate": 0.18,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "rhydon": {
+    "spawn": 2,
+    "catchRate": 0.09,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "chansey": {
+    "spawn": 2,
+    "catchRate": 0.05,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "tangela": {
+    "spawn": 2,
+    "catchRate": 0.07,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "kangaskhan": {
+    "spawn": 2,
+    "catchRate": 0.07,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 1,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "seadra": {
+    "spawn": 2,
+    "catchRate": 0.12,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "seaking": {
+    "spawn": 2,
+    "catchRate": 0.09,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "staryu": {
+    "spawn": 6,
+    "catchRate": 0.35,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "starmie": {
+    "spawn": 2,
+    "catchRate": 0.09,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "mr-mime": {
+    "spawn": 2,
+    "catchRate": 0.07,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 1
+  },
+  "pinsir": {
+    "spawn": 2,
+    "catchRate": 0.07,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 1,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "tauros": {
+    "spawn": 2,
+    "catchRate": 0.07,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 1,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "gyarados": {
+    "spawn": 2,
+    "catchRate": 0.07,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "lapras": {
+    "spawn": 2,
+    "catchRate": 0.07,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 1,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "ditto": {
+    "spawn": 2,
+    "catchRate": 0.05,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 1,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "vaporeon": {
+    "spawn": 2,
+    "catchRate": 0.07,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "jolteon": {
+    "spawn": 2,
+    "catchRate": 0.07,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "flareon": {
+    "spawn": 2,
+    "catchRate": 0.07,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "snorlax": {
+    "spawn": 2,
+    "catchRate": 0.04,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 1,
+    "canEvolve": false,
+    "gen": 1
+  },
+  "chikorita": {
+    "spawn": 28,
+    "catchRate": 0.29,
+    "rarity": "common",
+    "xpYield": 20,
+    "dustYield": 15,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 2
+  },
+  "bayleef": {
+    "spawn": 6,
+    "catchRate": 0.18,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 2,
+    "canEvolve": true,
+    "gen": 2
+  },
+  "meganium": {
+    "spawn": 2,
+    "catchRate": 0.07647058823529413,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 3,
+    "canEvolve": false,
+    "gen": 2
+  },
+  "cyndaquil": {
+    "spawn": 28,
+    "catchRate": 0.29,
+    "rarity": "common",
+    "xpYield": 20,
+    "dustYield": 15,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 2
+  },
+  "quilava": {
+    "spawn": 6,
+    "catchRate": 0.18,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 2,
+    "canEvolve": true,
+    "gen": 2
+  },
+  "typhlosion": {
+    "spawn": 2,
+    "catchRate": 0.07647058823529413,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 3,
+    "canEvolve": false,
+    "gen": 2
+  },
+  "totodile": {
+    "spawn": 28,
+    "catchRate": 0.29,
+    "rarity": "common",
+    "xpYield": 20,
+    "dustYield": 15,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 2
+  },
+  "croconaw": {
+    "spawn": 6,
+    "catchRate": 0.18,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 2,
+    "canEvolve": true,
+    "gen": 2
+  },
+  "feraligatr": {
+    "spawn": 2,
+    "catchRate": 0.07647058823529413,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 3,
+    "canEvolve": false,
+    "gen": 2
+  },
+  "sentret": {
+    "spawn": 28,
+    "catchRate": 0.35,
+    "rarity": "common",
+    "xpYield": 20,
+    "dustYield": 15,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 2
+  },
+  "furret": {
+    "spawn": 6,
+    "catchRate": 0.18294117647058826,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 2
+  },
+  "hoothoot": {
+    "spawn": 28,
+    "catchRate": 0.35,
+    "rarity": "common",
+    "xpYield": 20,
+    "dustYield": 15,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 2
+  },
+  "noctowl": {
+    "spawn": 6,
+    "catchRate": 0.18294117647058826,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 2
+  },
+  "ledyba": {
+    "spawn": 28,
+    "catchRate": 0.35,
+    "rarity": "common",
+    "xpYield": 20,
+    "dustYield": 15,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 2
+  },
+  "ledian": {
+    "spawn": 28,
+    "catchRate": 0.18294117647058826,
+    "rarity": "common",
+    "xpYield": 20,
+    "dustYield": 15,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 2
+  },
+  "spinarak": {
+    "spawn": 28,
+    "catchRate": 0.35,
+    "rarity": "common",
+    "xpYield": 20,
+    "dustYield": 15,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 2
+  },
+  "ariados": {
+    "spawn": 6,
+    "catchRate": 0.18294117647058826,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 2
+  },
+  "crobat": {
+    "spawn": 2,
+    "catchRate": 0.07294117647058826,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 3,
+    "canEvolve": false,
+    "gen": 2
+  },
+  "chinchou": {
+    "spawn": 28,
+    "catchRate": 0.35,
+    "rarity": "common",
+    "xpYield": 20,
+    "dustYield": 15,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 2
+  },
+  "lanturn": {
+    "spawn": 6,
+    "catchRate": 0.19411764705882354,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 2
+  },
+  "pichu": {
+    "spawn": 6,
+    "catchRate": 0.15,
+    "rarity": "uncommon",
+    "xpYield": 20,
+    "dustYield": 15,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 2
+  },
+  "cleffa": {
+    "spawn": 28,
+    "catchRate": 0.19,
+    "rarity": "common",
+    "xpYield": 20,
+    "dustYield": 15,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 2
+  },
+  "igglybuff": {
+    "spawn": 28,
+    "catchRate": 0.25,
+    "rarity": "common",
+    "xpYield": 20,
+    "dustYield": 15,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 2
+  },
+  "togepi": {
+    "spawn": 28,
+    "catchRate": 0.25,
+    "rarity": "common",
+    "xpYield": 20,
+    "dustYield": 15,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 2
+  },
+  "togetic": {
+    "spawn": 6,
+    "catchRate": 0.19411764705882354,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 2,
+    "canEvolve": true,
+    "gen": 2
+  },
+  "natu": {
+    "spawn": 28,
+    "catchRate": 0.35,
+    "rarity": "common",
+    "xpYield": 20,
+    "dustYield": 15,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 2
+  },
+  "xatu": {
+    "spawn": 6,
+    "catchRate": 0.09411764705882354,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 2
+  },
+  "mareep": {
+    "spawn": 28,
+    "catchRate": 0.25,
+    "rarity": "common",
+    "xpYield": 20,
+    "dustYield": 15,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 2
+  },
+  "flaaffy": {
+    "spawn": 28,
+    "catchRate": 0.17058823529411764,
+    "rarity": "common",
+    "xpYield": 20,
+    "dustYield": 15,
+    "evolutionStage": 2,
+    "canEvolve": true,
+    "gen": 2
+  },
+  "ampharos": {
+    "spawn": 2,
+    "catchRate": 0.07647058823529413,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 3,
+    "canEvolve": false,
+    "gen": 2
+  },
+  "bellossom": {
+    "spawn": 6,
+    "catchRate": 0.18,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 3,
+    "canEvolve": false,
+    "gen": 2
+  },
+  "marill": {
+    "spawn": 28,
+    "catchRate": 0.35,
+    "rarity": "common",
+    "xpYield": 20,
+    "dustYield": 15,
+    "evolutionStage": 2,
+    "canEvolve": true,
+    "gen": 2
+  },
+  "azumarill": {
+    "spawn": 6,
+    "catchRate": 0.19411764705882354,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 3,
+    "canEvolve": false,
+    "gen": 2
+  },
+  "sudowoodo": {
+    "spawn": 6,
+    "catchRate": 0.2549019607843137,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 2
+  },
+  "politoed": {
+    "spawn": 2,
+    "catchRate": 0.07647058823529413,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 3,
+    "canEvolve": false,
+    "gen": 2
+  },
+  "hoppip": {
+    "spawn": 28,
+    "catchRate": 0.35,
+    "rarity": "common",
+    "xpYield": 20,
+    "dustYield": 15,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 2
+  },
+  "skiploom": {
+    "spawn": 28,
+    "catchRate": 0.17058823529411764,
+    "rarity": "common",
+    "xpYield": 20,
+    "dustYield": 15,
+    "evolutionStage": 2,
+    "canEvolve": true,
+    "gen": 2
+  },
+  "jumpluff": {
+    "spawn": 6,
+    "catchRate": 0.08,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 3,
+    "canEvolve": false,
+    "gen": 2
+  },
+  "aipom": {
+    "spawn": 28,
+    "catchRate": 0.29,
+    "rarity": "common",
+    "xpYield": 20,
+    "dustYield": 15,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 2
+  },
+  "sunkern": {
+    "spawn": 28,
+    "catchRate": 0.35,
+    "rarity": "common",
+    "xpYield": 20,
+    "dustYield": 15,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 2
+  },
+  "sunflora": {
+    "spawn": 6,
+    "catchRate": 0.17058823529411764,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 2
+  },
+  "yanma": {
+    "spawn": 28,
+    "catchRate": 0.29411764705882354,
+    "rarity": "common",
+    "xpYield": 20,
+    "dustYield": 15,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 2
+  },
+  "wooper": {
+    "spawn": 28,
+    "catchRate": 0.35,
+    "rarity": "common",
+    "xpYield": 20,
+    "dustYield": 15,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 2
+  },
+  "quagsire": {
+    "spawn": 6,
+    "catchRate": 0.15294117647058826,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 2
+  },
+  "espeon": {
+    "spawn": 2,
+    "catchRate": 0.07647058823529413,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 2
+  },
+  "umbreon": {
+    "spawn": 2,
+    "catchRate": 0.07647058823529413,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 2
+  },
+  "murkrow": {
+    "spawn": 6,
+    "catchRate": 0.18,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 2
+  },
+  "slowking": {
+    "spawn": 6,
+    "catchRate": 0.17450980392156865,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 2
+  },
+  "misdreavus": {
+    "spawn": 6,
+    "catchRate": 0.18,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 2
+  },
+  "unown": {
+    "spawn": 28,
+    "catchRate": 0.35,
+    "rarity": "common",
+    "xpYield": 20,
+    "dustYield": 15,
+    "evolutionStage": 1,
+    "canEvolve": false,
+    "gen": 2
+  },
+  "wobbuffet": {
+    "spawn": 6,
+    "catchRate": 0.18,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 2
+  },
+  "girafarig": {
+    "spawn": 6,
+    "catchRate": 0.23529411764705882,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 2
+  },
+  "pineco": {
+    "spawn": 28,
+    "catchRate": 0.35,
+    "rarity": "common",
+    "xpYield": 20,
+    "dustYield": 15,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 2
+  },
+  "forretress": {
+    "spawn": 6,
+    "catchRate": 0.19411764705882354,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 2
+  },
+  "dunsparce": {
+    "spawn": 6,
+    "catchRate": 0.35,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 2
+  },
+  "gligar": {
+    "spawn": 6,
+    "catchRate": 0.13529411764705882,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 2
+  },
+  "steelix": {
+    "spawn": 2,
+    "catchRate": 0.09803921568627451,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 2
+  },
+  "snubbull": {
+    "spawn": 28,
+    "catchRate": 0.35,
+    "rarity": "common",
+    "xpYield": 20,
+    "dustYield": 15,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 2
+  },
+  "granbull": {
+    "spawn": 6,
+    "catchRate": 0.19411764705882354,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 2
+  },
+  "qwilfish": {
+    "spawn": 6,
+    "catchRate": 0.18,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 2
+  },
+  "scizor": {
+    "spawn": 2,
+    "catchRate": 0.09803921568627451,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 2
+  },
+  "shuckle": {
+    "spawn": 2,
+    "catchRate": 0.35,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 1,
+    "canEvolve": false,
+    "gen": 2
+  },
+  "heracross": {
+    "spawn": 2,
+    "catchRate": 0.17647058823529413,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 1,
+    "canEvolve": false,
+    "gen": 2
+  },
+  "sneasel": {
+    "spawn": 6,
+    "catchRate": 0.23529411764705882,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 2
+  },
+  "teddiursa": {
+    "spawn": 28,
+    "catchRate": 0.37058823529411764,
+    "rarity": "common",
+    "xpYield": 20,
+    "dustYield": 15,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 2
+  },
+  "ursaring": {
+    "spawn": 2,
+    "catchRate": 0.13529411764705882,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": true,
+    "gen": 2
+  },
+  "slugma": {
+    "spawn": 28,
+    "catchRate": 0.35,
+    "rarity": "common",
+    "xpYield": 20,
+    "dustYield": 15,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 2
+  },
+  "magcargo": {
+    "spawn": 6,
+    "catchRate": 0.19411764705882354,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 2
+  },
+  "swinub": {
+    "spawn": 28,
+    "catchRate": 0.35,
+    "rarity": "common",
+    "xpYield": 20,
+    "dustYield": 15,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 2
+  },
+  "piloswine": {
+    "spawn": 6,
+    "catchRate": 0.19411764705882354,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 2,
+    "canEvolve": true,
+    "gen": 2
+  },
+  "corsola": {
+    "spawn": 6,
+    "catchRate": 0.23529411764705882,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 2
+  },
+  "remoraid": {
+    "spawn": 28,
+    "catchRate": 0.35,
+    "rarity": "common",
+    "xpYield": 20,
+    "dustYield": 15,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 2
+  },
+  "octillery": {
+    "spawn": 6,
+    "catchRate": 0.19411764705882354,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 2
+  },
+  "delibird": {
+    "spawn": 28,
+    "catchRate": 0.29,
+    "rarity": "common",
+    "xpYield": 20,
+    "dustYield": 15,
+    "evolutionStage": 1,
+    "canEvolve": false,
+    "gen": 2
+  },
+  "mantine": {
+    "spawn": 6,
+    "catchRate": 0.18,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 2
+  },
+  "skarmory": {
+    "spawn": 6,
+    "catchRate": 0.18,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 1,
+    "canEvolve": false,
+    "gen": 2
+  },
+  "houndour": {
+    "spawn": 28,
+    "catchRate": 0.37058823529411764,
+    "rarity": "common",
+    "xpYield": 20,
+    "dustYield": 15,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 2
+  },
+  "houndoom": {
+    "spawn": 2,
+    "catchRate": 0.17647058823529413,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 2
+  },
+  "kingdra": {
+    "spawn": 2,
+    "catchRate": 0.17647058823529413,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 3,
+    "canEvolve": false,
+    "gen": 2
+  },
+  "phanpy": {
+    "spawn": 28,
+    "catchRate": 0.37058823529411764,
+    "rarity": "common",
+    "xpYield": 20,
+    "dustYield": 15,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 2
+  },
+  "donphan": {
+    "spawn": 2,
+    "catchRate": 0.13529411764705882,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 2
+  },
+  "porygon2": {
+    "spawn": 2,
+    "catchRate": 0.17647058823529413,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 2,
+    "canEvolve": true,
+    "gen": 2
+  },
+  "stantler": {
+    "spawn": 6,
+    "catchRate": 0.18,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 2
+  },
+  "smeargle": {
+    "spawn": 28,
+    "catchRate": 0.29,
+    "rarity": "common",
+    "xpYield": 20,
+    "dustYield": 15,
+    "evolutionStage": 1,
+    "canEvolve": false,
+    "gen": 2
+  },
+  "tyrogue": {
+    "spawn": 28,
+    "catchRate": 0.29411764705882354,
+    "rarity": "common",
+    "xpYield": 20,
+    "dustYield": 15,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 2
+  },
+  "hitmontop": {
+    "spawn": 6,
+    "catchRate": 0.18,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 2,
+    "canEvolve": false,
+    "gen": 2
+  },
+  "smoochum": {
+    "spawn": 6,
+    "catchRate": 0.19,
+    "rarity": "uncommon",
+    "xpYield": 20,
+    "dustYield": 15,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 2
+  },
+  "elekid": {
+    "spawn": 6,
+    "catchRate": 0.29,
+    "rarity": "uncommon",
+    "xpYield": 20,
+    "dustYield": 15,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 2
+  },
+  "magby": {
+    "spawn": 6,
+    "catchRate": 0.29,
+    "rarity": "uncommon",
+    "xpYield": 20,
+    "dustYield": 15,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 2
+  },
+  "miltank": {
+    "spawn": 6,
+    "catchRate": 0.18,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 1,
+    "canEvolve": false,
+    "gen": 2
+  },
+  "blissey": {
+    "spawn": 2,
+    "catchRate": 0.11764705882352941,
+    "rarity": "rare",
+    "xpYield": 60,
+    "dustYield": 60,
+    "evolutionStage": 3,
+    "canEvolve": false,
+    "gen": 2
+  },
+  "raikou": {
+    "spawn": 2,
+    "catchRate": 0.02,
+    "rarity": "legendary",
+    "xpYield": 150,
+    "dustYield": 150,
+    "evolutionStage": 1,
+    "canEvolve": false,
+    "gen": 2
+  },
+  "entei": {
+    "spawn": 2,
+    "catchRate": 0.02,
+    "rarity": "legendary",
+    "xpYield": 150,
+    "dustYield": 150,
+    "evolutionStage": 1,
+    "canEvolve": false,
+    "gen": 2
+  },
+  "suicune": {
+    "spawn": 2,
+    "catchRate": 0.02,
+    "rarity": "legendary",
+    "xpYield": 150,
+    "dustYield": 150,
+    "evolutionStage": 1,
+    "canEvolve": false,
+    "gen": 2
+  },
+  "larvitar": {
+    "spawn": 28,
+    "catchRate": 0.19,
+    "rarity": "common",
+    "xpYield": 20,
+    "dustYield": 15,
+    "evolutionStage": 1,
+    "canEvolve": true,
+    "gen": 2
+  },
+  "pupitar": {
+    "spawn": 6,
+    "catchRate": 0.08,
+    "rarity": "uncommon",
+    "xpYield": 35,
+    "dustYield": 30,
+    "evolutionStage": 2,
+    "canEvolve": true,
+    "gen": 2
+  },
+  "tyranitar": {
+    "spawn": 1,
+    "catchRate": 0.01764705882352941,
+    "rarity": "legendary",
+    "xpYield": 150,
+    "dustYield": 150,
+    "evolutionStage": 3,
+    "canEvolve": false,
+    "gen": 2
+  },
+  "lugia": {
+    "spawn": 1,
+    "catchRate": 0.011764705882352941,
+    "rarity": "legendary",
+    "xpYield": 150,
+    "dustYield": 150,
+    "evolutionStage": 1,
+    "canEvolve": false,
+    "gen": 2
+  },
+  "ho-oh": {
+    "spawn": 1,
+    "catchRate": 0.011764705882352941,
+    "rarity": "legendary",
+    "xpYield": 150,
+    "dustYield": 150,
+    "evolutionStage": 1,
+    "canEvolve": false,
+    "gen": 2
+  },
+  "celebi": {
+    "spawn": 1,
+    "catchRate": 0.017647058823529413,
+    "rarity": "legendary",
+    "xpYield": 150,
+    "dustYield": 150,
+    "evolutionStage": 1,
+    "canEvolve": false,
+    "gen": 2
+  }
+}
